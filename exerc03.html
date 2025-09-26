@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Saber</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: palegoldenrod;
+            margin: 0;
+        }
+        header {
+            background-color: darkkhaki;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 2px solid #bdb76b;
+        }
+        h1 {
+            color: aliceblue;
+            margin: 0;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: aliceblue;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #333;
+        }
+        main {
+            display: flex;
+            max-width: 900px;
+            margin: 32px auto 0 auto;
+            gap: 32px;
+        }
+        section.conteudo {
+            flex: 3;
+            background: #fffbe6;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 8px #0001;
+        }
+        .imagem-poeta {
+            background: linear-gradient(120deg, #f5e9b4 60%, #fffbe6 100%);
+            padding: 20px 0;
+            display: flex;
+            justify-content: center;
+            border-radius: 10px;
+            margin-bottom: 18px;
+        }
+        .imagem-poeta img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #bdb76b;
+            box-shadow: 0 2px 8px #0002;
+            background: #fff;
+        }
+        h4, h5 {
+            color: #333;
+            margin: 0;
+            text-align: center;
+        }
+        .poema {
+            margin: 32px 0 0 0;
+        }
+        .poema h3 {
+            color: gray;
+            margin: 0;
+            text-align: center;
+            font-weight: normal;
+            font-size: 1.1rem;
+        }
+        .data {
+            color: gray;
+            margin: 24px 0 0 0;
+            text-align: center;
+        }
+        aside {
+            flex: 1;
+            background: #f9f5d7;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 8px #0001;
+            margin-top: 0;
+            height: fit-content;
+        }
+        aside h3 {
+            color: #bdb76b;
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+        aside ul {
+            padding-left: 18px;
+            margin: 10px 0 0 0;
+        }
+        aside li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        footer {
+            background: darkkhaki;
+            color: aliceblue;
+            text-align: center;
+            padding: 18px 0;
+            border-radius: 0 0 12px 12px;
+            margin-top: 40px;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 800px) {
+            main {
+                flex-direction: column;
+                gap: 0;
+                padding: 0 2vw;
+            }
+            aside {
+                margin-top: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>O SABER</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Poemas</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="conteudo">
+            <div class="imagem-poeta">
+                <img src="imagens/luiz-pedro-bom.jpg" alt="Luiz Pedro Bom">
+            </div>
+            <h4>EFLÚVIOS DA ALMA EM SONETOS</h4>
+            <h5>Luiz Pedro Bom</h5>
+            <div class="poema">
+                <h3>Filho busque estudar enquanto moço!</h3>
+                <h3>Porque a luz do saber ampara a vida</h3>
+                <h3>O estudo abre-lhe a estrada e a saída...</h3>
+                <h3>Eu quisera, mas velho, já não posso!</h3>
+                <br>
+                <h3>O saber é uma fruta onde o caroço</h3>
+                <h3>Esconde toda força enriquecida</h3>
+                <h3>Pois nela só se toca em luta urdida</h3>
+                <h3>Com dor na carne, mas se toca ao osso!</h3>
+                <br>
+                <h3>Pois nesse trono o espírito e a mente</h3>
+                <h3>Procuram descobrir toda a magia</h3>
+                <h3>Concentrada no cosmos onisciente...</h3>
+                <br>
+                <h3>Mas aquele que busca alcança um dia,</h3>
+                <h3>Se o fizer com amor, humildemente,</h3>
+                <h3>A luz e a divinal soberania!</h3>
+            </div>
+            <h4 class="data">24/10/1998</h4>
+        </section>
+        <aside>
+            <h3>Sobre o Autor</h3>
+            <ul>
+                <li>Luiz Pedro Bom, poeta brasileiro.</li>
+                <li>Obra marcada por reflexões sobre a vida e o saber.</li>
+                <li>Escreveu diversos sonetos e poesias.</li>
+            </ul>
+            <h3>Links Úteis</h3>
+            <ul>
+                <li><a href="#" style="color:#bdb76b;">Mais poemas</a></li>
+                <li><a href="#" style="color:#bdb76b;">Biografia</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        &copy; 2025 O Saber. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
